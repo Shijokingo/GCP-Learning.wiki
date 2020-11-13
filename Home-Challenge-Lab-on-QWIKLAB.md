@@ -4,26 +4,25 @@ Getting Started: Create and Manage Cloud Resources: Challenge Lab GSP313
 
 Created by Dev Kumar Verma
 
-
 https://www.qwiklabs.com/focuses/10258?parent=catalog
 
-Topics tested:
+# Topics tested:
 
-Create an instance
+* Create an instance
 
-Create a 3-node Kubernetes cluster and run a simple service
+* Create a 3-node Kubernetes cluster and run a simple service
 
-Create an HTTP(s) load balancer in front of two web servers
+* Create an HTTP(s) load balancer in front of two web servers
 
-The challenge contains 3 compulsory tasks:
+* The challenge contains 3 compulsory tasks:
 
-Create a project jumphost instance (zone: us-east1-b);
+* Create a project jumphost instance (zone: us-east1-b);
 
-Create a Kubernetes service cluster;
+* Create a Kubernetes service cluster;
 
-Setup an HTTP load balancer to create the web server frontend.
+* Setup an HTTP load balancer to create the web server frontend.
 
-Task 1: Create a project jumphost instance
+## Task 1: Create a project jumphost instance
 You will use this instance to perform maintenance for the project.
 
 Requirements:
@@ -52,7 +51,7 @@ Use an f1-micro machine type.
 
 Use the default image type (Debian Linux).
 
-Task 2: Create a Kubernetes service cluster
+## Task 2: Create a Kubernetes service cluster
 The team is building an application that will use a service running on Kubernetes. You need to:
 
 Create a cluster (in the us-east1-b zone) to host the service.
@@ -108,7 +107,7 @@ gcloud config set compute/zone us-east1-bgcloud container clusters create nucleu
 
  
 
-Task 3: Set up an HTTP load balancer
+**## Task 3: Set up an HTTP load balancer**
 You will serve the site via nginx web servers, but you want to ensure that the environment is fault-tolerant. Create an HTTP load balancer with a managed instance group of 2 nginx web servers. Use the following code to configure the web servers; the team will replace this with their own configuration later.
 
 Hint: Refer and modify the procedures in the lab GSP007 Set Up Network and HTTP Load Balancers.
